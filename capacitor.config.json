@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.napmask",
+  "appName": "NapMask",
+  "webDir": "dist",
+  "ios": { "contentInset": "always" }
+}

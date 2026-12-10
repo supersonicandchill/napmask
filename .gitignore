@@ -1,0 +1,8 @@
+node_modules
+dist
+ios/App/Pods
+.DS_Store
+ios/App/build
+_stale
+_update.zip
+_dist.zip

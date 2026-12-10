@@ -1,0 +1,103 @@
+<meta name="color-scheme" content="light only">
+<title>NapMask Privacy and Support</title>
+<style>
+  /* Layout: one plain reading column. Privacy policy first, support second, linked by anchors. Single light look by the owner's standing rule. */
+  :root {
+    --bg: #F5F4EF;
+    --ink: #1A1A2E;
+    --head: #2B3A52;
+    --mark: #3D7A6F;
+    --rule: #D9D6CB;
+    --accent: #D4860B;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    color-scheme: light only;
+  }
+  html { color-scheme: light only; background: var(--bg) !important; }
+  body { background: var(--bg) !important; color: var(--ink); font: 17px/1.6 var(--sans); margin: 0; padding-inline: 20px; padding-block: 32px 64px; }
+  main { max-width: 40rem; margin-inline: auto; }
+  h1, h2 { font-family: var(--serif); color: var(--head); text-wrap: balance; line-height: 1.2; }
+  h1 { font-size: 2.1rem; margin: 0 0 4px; }
+  h2 { font-size: 1.35rem; margin: 40px 0 8px; padding-top: 18px; border-top: 2px solid var(--head); }
+  h3 { font-size: 1rem; margin: 22px 0 4px; color: var(--mark); letter-spacing: .04em; text-transform: uppercase; }
+  p, li { max-width: 65ch; }
+  ul { padding-left: 1.2em; }
+  li { margin-block: 4px; }
+  .meta { color: #4A4A5E; margin: 0 0 20px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 8px; }
+  a { color: var(--head); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .email { font-weight: 600; user-select: all; overflow-wrap: anywhere; }
+  .box { border: 1px solid var(--rule); border-left: 4px solid var(--mark); padding: 4px 16px 8px; margin: 16px 0; background: #FBFAF6; }
+  footer { margin-top: 40px; color: #4A4A5E; font-size: .9rem; }
+</style>
+
+<main>
+  <h1>NapMask</h1>
+  <p class="meta">Privacy policy and support. Last updated December 10, 2026.</p>
+  <nav aria-label="Sections"><a href="#privacy">Privacy policy</a><a href="#support">Support</a></nav>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p>NapMask does not collect your data. It has no account, no ads and no analytics, and it sends nothing about you to the developer or to anyone else.</p>
+  <p>NapMask comes in two forms: an iPhone app, and a free web version that runs in your browser. This policy covers both.</p>
+
+  <h3>The microphone</h3>
+  <p>The microphone is used only when you tap <strong>Measure your space</strong>. While it listens, the app works out how loud the noise is at different pitches. The audio itself is analyzed on your device (your phone, or the computer running your browser) and thrown away. It is not recorded to a file and it is not sent anywhere. In the web version your browser asks for permission first, and you can refuse.</p>
+
+  <h3>What stays on your device</h3>
+  <ul>
+    <li>A 24-band frequency shape of the noise you measured, and a few numbers used to build the mask from it. You can delete this from inside the app with <strong>Delete saved measurement</strong>.</li>
+    <li>Your settings: the mask you picked, the nap length, the level, and the positions of the Custom sliders.</li>
+    <li>iPhone app only: a note that you bought the unlock, so it still works when you are offline.</li>
+  </ul>
+  <p>In the iPhone app this data lives in the app's own storage on your device. Deleting the app removes it, and it may be included in your device backups, as other app data is. In the web version it lives in your browser's local storage on that device, and clearing the site's data in your browser removes it.</p>
+
+  <h3>Purchases</h3>
+  <p>The iPhone app is free to download, and the Traffic mask is free. A one-time unlock, priced in the App Store, adds Custom and Measure your space. It is sold and processed by Apple through the App Store. NapMask never sees your payment details or your Apple ID. It only learns whether the purchase went through.</p>
+  <p>The web version has no purchase. Everything in it is free, and nothing is sold, tracked or asked for.</p>
+
+  <h3>Network use and third parties</h3>
+  <p>NapMask's own code makes no network requests, and it includes no third-party analytics, advertising or tracking software.</p>
+  <p>The web version is hosted on GitHub Pages. GitHub's documentation states that when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes, whether or not the visitor is signed in to GitHub. That logging is done by GitHub under its own privacy statement. NapMask does not use it. The iPhone app is installed on your phone and does not load from a website.</p>
+
+  <h3>Children</h3>
+  <p>NapMask is not directed at children and collects no personal information from anyone.</p>
+
+  <h3>Changes</h3>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2 id="support">Support</h2>
+  <p>Questions, problems or ideas: email <span class="email">supersonicandchill@gmail.com</span>.</p>
+
+  <div class="box">
+    <h3>Measure your space says it heard almost nothing</h3>
+    <p>Start the noise before you tap the button, hold the phone where you will nap, and let it listen for at least 5 seconds. A quiet room has nothing to measure. Also check that NapMask is allowed to use the microphone: in Settings on iPhone, or in your browser's site settings on the web.</p>
+  </div>
+
+  <div class="box">
+    <h3>I turned the microphone off by mistake</h3>
+    <p>On iPhone: open the Settings app, tap NapMask, and switch Microphone on. Inside NapMask, the <strong>Open Settings</strong> button that appears after a refusal takes you there. In a browser: open the site settings from the address bar (usually the icon beside the address), allow the microphone, and reload the page.</p>
+  </div>
+
+  <div class="box">
+    <h3>The low end sounds thin</h3>
+    <p>Many small speakers, including phone speakers, are weak at low frequencies, and traffic rumble lives there. A speaker with full frequency response gives the masks what they need. Headphones also work if you can nap in them.</p>
+  </div>
+
+  <div class="box">
+    <h3>Restoring the unlock</h3>
+    <p>If you bought the unlock before and it is missing, tap <strong>Restore purchase</strong> in the iPhone app while signed in with the same Apple ID. You will not be charged again.</p>
+  </div>
+
+  <div class="box">
+    <h3>Where is the unlock in the web version?</h3>
+    <p>There isn't one. The web version is free and already includes Custom and Measure your space. The unlock only applies to the iPhone app.</p>
+  </div>
+
+  <div class="box">
+    <h3>The alarm</h3>
+    <p>NapMask does not sound an alarm. The timer only fades the mask out. Set an alarm in the Clock app.</p>
+  </div>
+
+  <footer>NapMask is not a medical device and makes no health claims. Long, loud playback can damage hearing, so keep the level low.</footer>
+</main>
